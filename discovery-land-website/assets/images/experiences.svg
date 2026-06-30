@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="562" viewBox="0 0 1000 562">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a3a5a"/>
+      <stop offset="100%" style="stop-color:#1a2535"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="562" fill="url(#bg)"/>
+  <text x="50%" y="48%" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Georgia,serif" font-size="50" letter-spacing="2">Extraordinary Experiences</text>
+  <text x="50%" y="56%" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-family="sans-serif" font-size="28" letter-spacing="3">LUXURY LIFESTYLE</text>
+</svg>
